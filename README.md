@@ -1,2 +1,3 @@
-# christovia-redirect
-christovia.com forwards to experiencethechrist.com
+# Christovia website
+
+The website at christovia.com (English) and christovia.com/ko (Korean).
